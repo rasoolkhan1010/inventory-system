@@ -1,0 +1,12 @@
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "admin123"
+}
+
+
+
+# POST  http://localhost:5000/api/inventory?page=1&limit=10
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwibWFya2V0X2lkIjpudWxsLCJpYXQiOjE3NzE3NTM3OTUsImV4cCI6MTc3MTg0MDE5NX0.Y6VDtS8hIFW9HGgcarvMRtdNvmOiSA6dES3GxTNeYQA
